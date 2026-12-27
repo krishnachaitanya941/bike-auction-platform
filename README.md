@@ -7,7 +7,7 @@ Administrators can manage bikes and auctions.
 ## Live application
 
 - Frontend: <https://bike-auction-platform-phi.vercel.app>
-- API health: <https://bike-auction-platform-0zhd.onrender.com/health>
+- API health: <https://revbid-backend.onrender.com/health>
 
 ### Demo sign-in
 
@@ -157,7 +157,7 @@ explicitly reviewing their effects.
 
 Configure the Vercel project root as `web/`, build command `npm run build`, and
 output directory `dist`. Set `VITE_API_URL` to
-`https://bike-auction-platform-0zhd.onrender.com` for production builds. The
+`https://revbid-backend.onrender.com` for production builds. The
 SPA route rewrite is configured in [web/vercel.json](web/vercel.json).
 
 The API CORS allowlist must match the exact deployed frontend origin. Changes to
@@ -166,3 +166,4 @@ repository does not deploy automatically.
 
 For component boundaries, database design, lifecycle, bid processing, and
 security trade-offs, see [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+
